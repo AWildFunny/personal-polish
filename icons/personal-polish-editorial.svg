@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">personal-polish — editorial icon</title>
+  <desc id="desc">A manuscript, editing pen and small polish sparkle on a warm square.</desc>
+  <rect x="96" y="55" width="320" height="320" rx="74" fill="#E8EDE8"/>
+  <rect x="151" y="97" width="210" height="233" rx="22" fill="#FFFEFA" stroke="#263B38" stroke-width="10"/>
+  <path d="M184 154h125M184 186h105M184 218h92" stroke="#647E76" stroke-width="9" stroke-linecap="round"/>
+  <path d="M228 270l101-101 25 25-101 101-40 14z" fill="#D7A76E" stroke="#263B38" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M228 270l25 25-40 14z" fill="#263B38"/>
+  <path d="M311 186l25 25" stroke="#263B38" stroke-width="8"/>
+  <path d="M364 112l6-16 6 16 16 6-16 6-6 16-6-16-16-6z" fill="#D7A76E"/>
+  <text x="256" y="450" fill="#263B38" font-family="Microsoft YaHei, 微软雅黑, sans-serif" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="0.2">personal-polish</text>
+</svg>

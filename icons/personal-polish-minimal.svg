@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">personal-polish — minimal icon</title>
+  <desc id="desc">An open quotation and a writing nib with a restrained golden accent on dark charcoal.</desc>
+  <rect x="96" y="55" width="320" height="320" rx="74" fill="#222B32"/>
+  <path d="M169 148c-18 20-25 40-25 66v38h55v-56h-28c2-13 9-24 21-37zM250 148c-18 20-25 40-25 66v38h55v-56h-28c2-13 9-24 21-37z" fill="#F6F2E9"/>
+  <path d="M327 190l29 29-69 69-36 7 7-36z" fill="#D4AC69" stroke="#F6F2E9" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M327 190l14-14 29 29-14 14" fill="#F6F2E9"/>
+  <path d="M258 259l29 29" stroke="#222B32" stroke-width="7"/>
+  <path d="M355 117l5-13 5 13 13 5-13 5-5 13-5-13-13-5z" fill="#D4AC69"/>
+  <text x="256" y="450" fill="#222B32" font-family="Microsoft YaHei, 微软雅黑, sans-serif" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="0.2">personal-polish</text>
+</svg>

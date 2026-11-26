@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人风格润色"
+  short_description: "增量学习个人语言习惯生成场景风格卡，并按去AI味、不防御不夸大规范润色中文"
+  default_prompt: "Use $personal-polish to learn my writing style into scenario profile cards or polish text in my voice without AI-isms, hedging, or exaggeration."

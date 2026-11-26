@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / Obsidian
+.obsidian/
+.trash/
+
+# Personal style cards kept out of the public repository
+profiles/blog-essay.md
+profiles/blog-analysis.md
+profiles/blog-tech.md
+
+# Temporary files
+*.tmp
+*.log
