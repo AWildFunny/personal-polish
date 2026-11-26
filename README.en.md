@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="icons/personal-polish-preview.png" alt="personal-polish" width="860">
+  <img src="icons/personal-polish-icon.png" alt="personal-polish" width="220">
 
   <p><strong>Turn your writing habits into cards a model can follow.</strong></p>
   <p>Extract scenario-specific style cards from your own texts, then write and polish in that voice without the AI tone.</p>
@@ -67,7 +67,7 @@ personal-polish/
 │  └─ style-card-template.md       # Scenario style-card template
 ├─ profiles/
 │  └─ README.md                    # Put your own scenario cards here
-├─ icons/                          # Skill icons and preview image
+├─ icons/                          # Skill icon
 ├─ assets/
 │  └─ workflow.png                 # Workflow diagram
 └─ docs/

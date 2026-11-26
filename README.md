@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="icons/personal-polish-preview.png" alt="personal-polish" width="860">
+  <img src="icons/personal-polish-icon.png" alt="personal-polish" width="220">
 
   <p><strong>把你的写作习惯，变成模型能照着写的卡片。</strong></p>
   <p>从历史语料里提炼场景风格卡，再按卡写作、润色，顺手清掉 AI 味。</p>
@@ -67,7 +67,7 @@ personal-polish/
 │  └─ style-card-template.md       # 场景风格卡模板
 ├─ profiles/
 │  └─ README.md                    # 你的场景风格卡放这里
-├─ icons/                          # 技能图标与预览图
+├─ icons/                          # 技能图标
 ├─ assets/
 │  └─ workflow.png                 # 工作流示意图
 └─ docs/
