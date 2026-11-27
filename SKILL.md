@@ -5,7 +5,11 @@ description: >-
   style cards and polish or rewrite Chinese text to remove AI-isms (neither
   overly defensive nor exaggerated) while matching human habits. Use when the
   user wants to extract their writing style from sample texts, update or create
-  a style profile, or polish/rewrite text in their voice without AI tone.
+  a style profile, or polish/rewrite text in their voice without AI tone—including
+  Chinese triggers like "学习我的文风 / 总结语言习惯 / 更新风格卡 / 去 AI 味 / 润色 /
+  改自然点 / 说人话 / 太生硬了 / 按我的口吻写". Do not use for translation,
+  Simplified-to-Traditional Chinese conversion, proofread-only typo checks, or
+  impersonating another real person without authorization.
 metadata:
   version: "0.1.0"
   portability: "model-agnostic"

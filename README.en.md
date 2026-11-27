@@ -54,6 +54,37 @@ The full loop:
 4. It loads the core style card plus `references/de-ai-guidelines.md`, then applies the conflict order below.
 5. By default it returns only the final body text. Ask for the red-line audit table if you need a change log.
 
+### Human-Agent Flow
+
+```mermaid
+flowchart TB
+  subgraph USER["User · Actions"]
+    U1["Provide samples: articles / notes / links"]
+    U2["Decide placement: merge or create card"]
+    U3["Send draft to polish or writing topic"]
+    U4["Pick target scenario style card"]
+    U5["Review final text (optional: request audit table)"]
+  end
+
+  subgraph AGENT["Agent · Workflow"]
+    A1["Workflow A: close-read & extract 6 trait groups"]
+    A2["Compare against profiles/, propose placement (wait)"]
+    A3["Write or update profiles/&lt;scene&gt;.md"]
+    A4["Workflow B: scan profiles/ and list cards"]
+    A5["Load core card + de-ai-guidelines.md (+ excerpts if long)"]
+    A6["Rewrite by conflict order & check 3-layer red lines"]
+  end
+
+  U1 -->|"writing samples"| A1 --> A2
+  A2 -->|"trait summary + proposal"| U2
+  U2 -->|"confirm write"| A3
+
+  U3 -->|"draft / topic"| A4
+  A4 -->|"card list"| U4
+  U4 -->|"selected card"| A5 --> A6
+  A6 -->|"final body text"| U5
+```
+
 ## Repository layout
 
 ```text
